@@ -1,0 +1,1023 @@
+{
+  "schema_version": "1.5",
+  "sources": [
+    {
+      "category": "french-media",
+      "name": "Global Security Mag",
+      "url": "https://www.globalsecuritymag.fr/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "Global Security Mag: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ]
+    },
+    {
+      "category": "french-media",
+      "name": "IT-Connect",
+      "url": "https://www.it-connect.fr/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "IT-Connect: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ]
+    },
+    {
+      "category": "french-media",
+      "name": "LeMagIT",
+      "url": "https://www.lemagit.fr/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "LeMagIT: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ],
+      "rss_feed": "https://www.lemagit.fr/rss/ContentSyndication.xml"
+    },
+    {
+      "category": "french-media",
+      "name": "Next",
+      "url": "https://next.ink/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "Next: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ],
+      "rss_feed": "https://next.ink/feed/"
+    },
+    {
+      "category": "french-media",
+      "name": "Numerama",
+      "url": "https://www.numerama.com/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "Numerama: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ]
+    },
+    {
+      "category": "french-media",
+      "name": "Silicon",
+      "url": "https://www.silicon.fr/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "Silicon: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ]
+    },
+    {
+      "category": "french-media",
+      "name": "UnderNews",
+      "url": "https://www.undernews.fr/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "UnderNews: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ]
+    },
+    {
+      "category": "french-media",
+      "name": "ZATAZ",
+      "url": "https://www.zataz.com/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "ZATAZ: french-language cybersecurity journalism and analysis.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "france"
+      ],
+      "rss_feed": "https://www.zataz.com/feed/"
+    },
+    {
+      "category": "general-news",
+      "name": "01net",
+      "url": "https://www.01net.com/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "French technology and digital security news.",
+      "keywords": [
+        "technology",
+        "consumer-security",
+        "news"
+      ]
+    },
+    {
+      "category": "general-news",
+      "name": "Clubic",
+      "url": "https://www.clubic.com/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "French technology news and cybersecurity coverage.",
+      "keywords": [
+        "technology",
+        "cybersecurity",
+        "news"
+      ]
+    },
+    {
+      "category": "general-news",
+      "name": "Korben",
+      "url": "https://korben.info/",
+      "language": "fr",
+      "monitoring_type": "news",
+      "description": "French technology, privacy and security commentary.",
+      "keywords": [
+        "technology",
+        "privacy",
+        "security"
+      ]
+    },
+    {
+      "category": "general-news",
+      "name": "PCMag",
+      "url": "https://www.pcmag.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Technology news and product security coverage.",
+      "keywords": [
+        "technology",
+        "products",
+        "security"
+      ]
+    },
+    {
+      "category": "general-news",
+      "name": "WIRED Security",
+      "url": "https://www.wired.com/category/security/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "International reporting on security and digital society.",
+      "keywords": [
+        "security",
+        "privacy",
+        "investigations"
+      ]
+    },
+    {
+      "category": "grc",
+      "name": "The Cyber Express",
+      "url": "https://thecyberexpress.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Cybersecurity news including governance and compliance.",
+      "keywords": [
+        "grc",
+        "compliance",
+        "cybersecurity"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "ANSSI",
+      "url": "https://cyber.gouv.fr/",
+      "language": "fr",
+      "monitoring_type": "advisory",
+      "description": "ANSSI: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "Australian Cyber Security Centre",
+      "url": "https://www.cyber.gov.au/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Australian Cyber Security Centre: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "Canadian Centre for Cyber Security",
+      "url": "https://www.cyber.gc.ca/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Canadian Centre for Cyber Security: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "CERT-EU",
+      "url": "https://cert.europa.eu/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "CERT-EU: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ],
+      "rss_feed": "https://cert.europa.eu/publications/security-advisories-rss"
+    },
+    {
+      "category": "institutions",
+      "name": "CERT-FR",
+      "url": "https://www.cert.ssi.gouv.fr/",
+      "language": "fr",
+      "monitoring_type": "advisory",
+      "description": "CERT-FR: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "CISA",
+      "url": "https://www.cisa.gov/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "CISA: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ],
+      "rss_feed": "https://www.cisa.gov/rss.xml"
+    },
+    {
+      "category": "institutions",
+      "name": "ENISA",
+      "url": "https://www.enisa.europa.eu/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "ENISA: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "JPCERT/CC",
+      "url": "https://www.jpcert.or.jp/english/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "JPCERT/CC: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "institutions",
+      "name": "NCSC UK",
+      "url": "https://www.ncsc.gov.uk/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "NCSC UK: official cybersecurity alerts, guidance and coordination.",
+      "keywords": [
+        "advisories",
+        "alerts",
+        "government"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "BleepingComputer: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ],
+      "rss_feed": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "category": "international-media",
+      "name": "Cybernews",
+      "url": "https://cybernews.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Cybersecurity news, breaches and threat reporting.",
+      "keywords": [
+        "cybercrime",
+        "data-breaches",
+        "news"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "CyberScoop",
+      "url": "https://cyberscoop.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "CyberScoop: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "Cybersecurity News",
+      "url": "https://cybersecuritynews.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Coverage of vulnerabilities, attacks and data breaches.",
+      "keywords": [
+        "vulnerabilities",
+        "attacks",
+        "data-breaches"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Dark Reading: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ],
+      "rss_feed": "https://www.darkreading.com/rss.xml"
+    },
+    {
+      "category": "international-media",
+      "name": "GBHackers",
+      "url": "https://gbhackers.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "GBHackers: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "HackRead",
+      "url": "https://hackread.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "HackRead: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Help Net Security: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Infosecurity Magazine: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Krebs on Security: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "Reuters Cybersecurity",
+      "url": "https://www.reuters.com/technology/cybersecurity/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "Cybersecurity reporting from international news agency.",
+      "keywords": [
+        "cybersecurity",
+        "policy",
+        "incidents"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "SC World",
+      "url": "https://www.scworld.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "SC World: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "SecurityWeek: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ],
+      "rss_feed": "https://www.securityweek.com/feed/"
+    },
+    {
+      "category": "international-media",
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "The Hacker News: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ],
+      "rss_feed": "https://thehackernews.com/feeds/posts/default?alt=rss"
+    },
+    {
+      "category": "international-media",
+      "name": "The Record",
+      "url": "https://therecord.media/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "The Record: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "international-media",
+      "name": "The Register Security",
+      "url": "https://www.theregister.com/security/",
+      "language": "en",
+      "monitoring_type": "news",
+      "description": "The Register Security: international cybersecurity news and incident reporting.",
+      "keywords": [
+        "cybersecurity",
+        "news",
+        "threats"
+      ]
+    },
+    {
+      "category": "red-teaming",
+      "name": "Hackaday",
+      "url": "https://hackaday.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Hardware projects and hardware hacking coverage.",
+      "keywords": [
+        "hardware",
+        "hacking",
+        "embedded"
+      ]
+    },
+    {
+      "category": "red-teaming",
+      "name": "Le Blog du Hacker",
+      "url": "https://www.leblogduhacker.fr/",
+      "language": "fr",
+      "monitoring_type": "research",
+      "description": "French educational hacking and security resources.",
+      "keywords": [
+        "pentesting",
+        "training",
+        "hacking"
+      ]
+    },
+    {
+      "category": "red-teaming",
+      "name": "The Hacker Recipes",
+      "url": "https://www.thehacker.recipes/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Technical offensive security knowledge base.",
+      "keywords": [
+        "pentesting",
+        "active-directory",
+        "red-team"
+      ]
+    },
+    {
+      "category": "regulations",
+      "name": "CNIL",
+      "url": "https://www.cnil.fr/",
+      "language": "fr",
+      "monitoring_type": "advisory",
+      "description": "CNIL: cybersecurity frameworks, regulation and policy.",
+      "keywords": [
+        "regulation",
+        "standards",
+        "compliance"
+      ]
+    },
+    {
+      "category": "regulations",
+      "name": "European Commission Digital Strategy",
+      "url": "https://digital-strategy.ec.europa.eu/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "European Commission Digital Strategy: cybersecurity frameworks, regulation and policy.",
+      "keywords": [
+        "regulation",
+        "standards",
+        "compliance"
+      ]
+    },
+    {
+      "category": "regulations",
+      "name": "MITRE ATT&CK",
+      "url": "https://attack.mitre.org/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "MITRE ATT&CK: cybersecurity frameworks, regulation and policy.",
+      "keywords": [
+        "regulation",
+        "standards",
+        "compliance"
+      ]
+    },
+    {
+      "category": "regulations",
+      "name": "NIST Cybersecurity",
+      "url": "https://www.nist.gov/cybersecurity",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "NIST Cybersecurity: cybersecurity frameworks, regulation and policy.",
+      "keywords": [
+        "regulation",
+        "standards",
+        "compliance"
+      ]
+    },
+    {
+      "category": "research",
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "arXiv: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ],
+      "rss_feed": "https://rss.arxiv.org/rss/cs.CR"
+    },
+    {
+      "category": "research",
+      "name": "Cloud Security Alliance",
+      "url": "https://cloudsecurityalliance.org/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Cloud Security Alliance: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ]
+    },
+    {
+      "category": "research",
+      "name": "IEEE Security & Privacy",
+      "url": "https://www.computer.org/csdl/magazine/sp",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "IEEE Security & Privacy: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ]
+    },
+    {
+      "category": "research",
+      "name": "NDSS Symposium",
+      "url": "https://www.ndss-symposium.org/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "NDSS Symposium: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ]
+    },
+    {
+      "category": "research",
+      "name": "OpenSSF",
+      "url": "https://openssf.org/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "OpenSSF: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ]
+    },
+    {
+      "category": "research",
+      "name": "OWASP",
+      "url": "https://owasp.org/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "OWASP: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ]
+    },
+    {
+      "category": "research",
+      "name": "USENIX Security",
+      "url": "https://www.usenix.org/conferences/byname/108",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "USENIX Security: academic and community security research.",
+      "keywords": [
+        "research",
+        "security",
+        "innovation"
+      ],
+      "rss_feed": "https://www.usenix.org/taxonomy/term/108/all/feed"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Check Point Research",
+      "url": "https://research.checkpoint.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Check Point Research: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ],
+      "rss_feed": "https://research.checkpoint.com/feed/"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Cisco Talos",
+      "url": "https://blog.talosintelligence.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Cisco Talos: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ],
+      "rss_feed": "https://blog.talosintelligence.com/rss/"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Elastic Security Labs",
+      "url": "https://www.elastic.co/security-labs",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Elastic Security Labs: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "ESET WeLiveSecurity",
+      "url": "https://www.welivesecurity.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "ESET WeLiveSecurity: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Fortinet FortiGuard Labs",
+      "url": "https://www.fortinet.com/fortiguard/labs",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Fortinet FortiGuard Labs: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Google Project Zero",
+      "url": "https://googleprojectzero.blogspot.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Google Project Zero: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Google Threat Intelligence",
+      "url": "https://cloud.google.com/security",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Google Threat Intelligence: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Kaspersky Securelist",
+      "url": "https://securelist.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Kaspersky Securelist: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ],
+      "rss_feed": "https://securelist.com/feed/"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Palo Alto Networks Unit 42",
+      "url": "https://unit42.paloaltonetworks.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Palo Alto Networks Unit 42: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ],
+      "rss_feed": "https://unit42.paloaltonetworks.com/feed/"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "PortSwigger Research",
+      "url": "https://portswigger.net/research",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "PortSwigger Research: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ],
+      "rss_feed": "https://portswigger.net/research/rss"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "SANS Internet Storm Center",
+      "url": "https://isc.sans.edu/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "SANS Internet Storm Center: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ],
+      "rss_feed": "https://isc.sans.edu/rssfeed_full.xml"
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "SentinelLabs",
+      "url": "https://www.sentinelone.com/labs/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "SentinelLabs: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "name": "Sophos X-Ops",
+      "url": "https://news.sophos.com/",
+      "language": "en",
+      "monitoring_type": "research",
+      "description": "Sophos X-Ops: security research and threat intelligence publications.",
+      "keywords": [
+        "threat-intelligence",
+        "malware",
+        "research"
+      ]
+    },
+    {
+      "category": "vendors",
+      "name": "Cisco Security Advisories",
+      "url": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Cisco Security Advisories: vendor security advisories, patches and research.",
+      "keywords": [
+        "vendor-advisories",
+        "patches",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "category": "vendors",
+      "name": "Fortinet PSIRT",
+      "url": "https://www.fortiguard.com/psirt",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Fortinet PSIRT: vendor security advisories, patches and research.",
+      "keywords": [
+        "vendor-advisories",
+        "patches",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "category": "vendors",
+      "name": "Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Microsoft Security Blog: vendor security advisories, patches and research.",
+      "keywords": [
+        "vendor-advisories",
+        "patches",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "category": "vendors",
+      "name": "Microsoft Security Response Center",
+      "url": "https://msrc.microsoft.com/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Microsoft Security Response Center: vendor security advisories, patches and research.",
+      "keywords": [
+        "vendor-advisories",
+        "patches",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "category": "vendors",
+      "name": "Palo Alto Networks Security Advisories",
+      "url": "https://security.paloaltonetworks.com/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Palo Alto Networks Security Advisories: vendor security advisories, patches and research.",
+      "keywords": [
+        "vendor-advisories",
+        "patches",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "category": "vulnerabilities",
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "CISA KEV: vulnerability intelligence, exploit status and risk scoring.",
+      "keywords": [
+        "cve",
+        "vulnerabilities",
+        "exploits"
+      ]
+    },
+    {
+      "category": "vulnerabilities",
+      "name": "CVE Program",
+      "url": "https://www.cve.org/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "CVE Program: vulnerability intelligence, exploit status and risk scoring.",
+      "keywords": [
+        "cve",
+        "vulnerabilities",
+        "exploits"
+      ]
+    },
+    {
+      "category": "vulnerabilities",
+      "name": "Exploit Database",
+      "url": "https://www.exploit-db.com/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "Exploit Database: vulnerability intelligence, exploit status and risk scoring.",
+      "keywords": [
+        "cve",
+        "vulnerabilities",
+        "exploits"
+      ]
+    },
+    {
+      "category": "vulnerabilities",
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "FIRST EPSS: vulnerability intelligence, exploit status and risk scoring.",
+      "keywords": [
+        "cve",
+        "vulnerabilities",
+        "exploits"
+      ]
+    },
+    {
+      "category": "vulnerabilities",
+      "name": "GitHub Security Advisories",
+      "url": "https://github.com/advisories",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "GitHub Security Advisories: vulnerability intelligence, exploit status and risk scoring.",
+      "keywords": [
+        "cve",
+        "vulnerabilities",
+        "exploits"
+      ]
+    },
+    {
+      "category": "vulnerabilities",
+      "name": "NIST NVD",
+      "url": "https://nvd.nist.gov/",
+      "language": "en",
+      "monitoring_type": "advisory",
+      "description": "NIST NVD: vulnerability intelligence, exploit status and risk scoring.",
+      "keywords": [
+        "cve",
+        "vulnerabilities",
+        "exploits"
+      ]
+    }
+  ]
+}

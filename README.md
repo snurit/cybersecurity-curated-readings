@@ -23,7 +23,7 @@ La pluspart de ces ressources sont gratuites ou nécessitent la création d'un c
 - :gb: [Bleepingcomputer.com](https://www.bleepingcomputer.com/) : Informations IT et cybersécurité
 - :fr: [it-connect](https://www.it-connect.fr/) : comprend des tutoriaux IT (dont cybersécurité), des news et autres ressources
 - :fr: [01.net](https://www.01net.com) : site d'information généraliste IT
-> Pour votre veille cyber, vous pouvez utiliser le fichier yaml [cybernews_sources.yaml](./cybernews_sources.yaml) avec votre agent IA préféré
+> Pour votre veille cyber, vous pouvez utiliser le fichier json [cybernews_sources.json](./cyberwatch_sources.json) avec votre agent IA préféré
 
 ## Aggrégateurs d'informations
 - :gb: [Feedly](https://feedly.com/) : Aggrégation de liens RSS et sources d'informations
